@@ -11,6 +11,6 @@ RUN apt-get update \
         libicu66 \
         libssl1.1 \
     && curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh \
-    && bash /tmp/dotnet-install.sh --channel 11.0 --runtime dotnet --install-dir "$DOTNET_ROOT" \
+    && bash /tmp/dotnet-install.sh --channel 11.0 --runtime aspnetcore --install-dir "$DOTNET_ROOT" \
     && rm /tmp/dotnet-install.sh \
     && rm -rf /var/lib/apt/lists/*
